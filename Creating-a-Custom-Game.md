@@ -1,4 +1,4 @@
-# Creating a Custom Game
+
 ![bitmoji](https://sdk.bitmoji.com/render/panel/585b164a-2a8f-4a01-87a6-2186e9ad7eb1-25963274-2f66-4e42-b8ab-903257415e7b-v1.png?transparent=1&palette=1&width=246)
 
 ## Creating a game
