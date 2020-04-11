@@ -1,4 +1,3 @@
-# Game Statistics
 ![bitmoji](https://sdk.bitmoji.com/render/panel/e09b6e67-e890-4746-9111-0f4c2de77dec-25963274-2f66-4e42-b8ab-903257415e7b-v1.png?transparent=1&palette=1&width=246)
 
 ## Definition
